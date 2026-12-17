@@ -1,0 +1,14 @@
+{
+  "input_recent_candidates": 23,
+  "cleaned": 23,
+  "without_automatic_cleaning_flags": 23,
+  "flagged": [],
+  "unique_body_hashes": 23,
+  "gold_labels": 0,
+  "training_eligible": 0,
+  "limits": [
+    "Heuristic cleaning can remove content-bearing templates",
+    "Manual/AI body review still required",
+    "No claim of near-duplicate or event-disjoint independence"
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "record": "https://zenodo.org/records/24646310",
+  "all_languages_rows": 12744,
+  "chinese_rows": 258,
+  "covered_topics": 7,
+  "label_origins": {
+    "publisher_section_jsonld": 258
+  },
+  "coverage": {
+    "01000000": {
+      "name": "艺术、文化、娱乐和媒体",
+      "rows": 5
+    },
+    "02000000": {
+      "name": "犯罪、法律和司法",
+      "rows": 0
+    },
+    "03000000": {
+      "name": "灾难、事故和突发事件",
+      "rows": 0
+    },
+    "04000000": {
+      "name": "经济、商业和金融",
+      "rows": 50
+    },
+    "05000000": {
+      "name": "教育",
+      "rows": 0
+    },
+    "06000000": {
+      "name": "环境",
+      "rows": 0
+    },
+    "07000000": {
+      "name": "卫生",
+      "rows": 50
+    },
+    "08000000": {
+      "name": "人性",
+      "rows": 27
+    },
+    "09000000": {
+      "name": "劳动",
+      "rows": 0
+    },
+    "10000000": {
+      "name": "生活方式和休闲",
+      "rows": 26
+    },
+    "11000000": {
+      "name": "政治",
+      "rows": 50
+    },
+    "12000000": {
+      "name": "宗教和信仰",
+      "rows": 0
+    },
+    "13000000": {
+      "name": "科学技术",
+      "rows": 0
+    },
+    "14000000": {
+      "name": "社会",
+      "rows": 0
+    },
+    "15000000": {
+      "name": "体育",
+      "rows": 50
+    },
+    "16000000": {
+      "name": "冲突、战争与和平",
+      "rows": 0
+    },
+    "17000000": {
+      "name": "天气",
+      "rows": 0
+    }
+  },
+  "crawl_months_NOT_publication_months": {
+    "202401": 13,
+    "202402": 4,
+    "202403": 6,
+    "202404": 7,
+    "202405": 5,
+    "202406": 1,
+    "202407": 1,
+    "202408": 12,
+    "202410": 13,
+    "202412": 10,
+    "202501": 2,
+    "202502": 12,
+    "202503": 5,
+    "202505": 8,
+    "202506": 8,
+    "202507": 3,
+    "202509": 1,
+    "202510": 15,
+    "202511": 2,
+    "202512": 19,
+    "202601": 39,
+    "202602": 27,
+    "202603": 12,
+    "202604": 17,
+    "202605": 11,
+    "202607": 4,
+    "202608": 1
+  },
+  "unique_text_hashes": 258,
+  "domains": {
+    "www.worldjournal.com": 19,
+    "www.cna.com.tw": 11,
+    "tw.news.yahoo.com": 30,
+    "sports.ettoday.net": 35,
+    "art.ltn.com.tw": 15,
+    "sports.ltn.com.tw": 15,
+    "finance.ettoday.net": 17,
+    "def.ltn.com.tw": 5,
+    "www.koreastardaily.com": 28,
+    "news.ltn.com.tw": 32,
+    "health.ltn.com.tw": 18,
+    "topick.hket.com": 4,
+    "www.walkerland.com.tw": 25,
+    "health.ettoday.net": 4
+  },
+  "eligible_for_training": false,
+  "caveats": [
+    "Full articles, not a headline benchmark",
+    "Source-section-derived labels are not per-article human gold",
+    "Chinese samples do not cover all 17 topics",
+    "Publication dates are not provided",
+    "Near-duplicate and event overlap with training data not yet checked",
+    "Text retains original publishers rights; do not redistribute as CC BY-SA text"
+  ]
+}

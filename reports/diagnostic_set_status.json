@@ -1,0 +1,20 @@
+{
+  "source_sha256": "faf70fb03d3817feec53081f353fb97c11cc6ba4635ba7ded9a60dab19b6270c",
+  "cleaned_rows": 23,
+  "title_and_lead_AI_inspected": 23,
+  "provisional_AI_labels": 12,
+  "ambiguous_or_unreviewed": 11,
+  "AI_label_counts": {
+    "08000000": 1,
+    "11000000": 1,
+    "07000000": 6,
+    "03000000": 1,
+    "01000000": 1,
+    "12000000": 1,
+    "05000000": 1
+  },
+  "human_reviewed": 0,
+  "gold_labels": 0,
+  "approved_for_final_accuracy": 0,
+  "training_eligible": 0
+}

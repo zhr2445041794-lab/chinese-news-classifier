@@ -1,0 +1,20 @@
+{
+  "candidate_count": 38,
+  "article_date_template_extracted": 38,
+  "no_parseable_date_template": 0,
+  "article_template_years": {
+    "2020": 11,
+    "2023": 4,
+    "2024": 14,
+    "2025": 9
+  },
+  "recent_since_2024": 23,
+  "recent_topic_candidates_NOT_gold": {
+    "06000000": 8,
+    "07000000": 7,
+    "12000000": 8
+  },
+  "gold_labels": 0,
+  "training_eligible": 0,
+  "body_caveat": "Only 3 clean-text API extracts returned; other pages have raw wikitext with navigation/templates. Must clean and review before use."
+}

@@ -1,0 +1,72 @@
+{
+  "source": {
+    "repository": "https://github.com/649453932/Chinese-Text-Classification-Pytorch",
+    "revision": "6cb26819af7b646275aff8a4693676f2849e67f6",
+    "sha256": {
+      "class.txt": "005e8813ad639c219e5902dc84889202b4a717b4238497d26c3fbd5e43927a86",
+      "train.txt": "ba6fcbbb8fb809a9eb2be443b6b4db533c147861d94ebe0931b8c6092d8abe94",
+      "dev.txt": "6ed73aa2c57ee1560c8f76570d48735c4b1c29ae4983fe3523d56e115813e175",
+      "test.txt": "ebecc8c896635ad69730083ca7b81d37c42c9a5779bc05c9d2479d894e34f026",
+      "README.md": "5dd0c7071b71e7fce3582762cf34f63b8347180cb81e47973161f6708d1ca9b7",
+      "LICENSE": "c59122f7624279cb08820f671fc5a30fb72d97fbe84fc2f1603ba4df70967ad4"
+    },
+    "upstream": "https://github.com/thunlp/THUCTC",
+    "license_note": "Mirror LICENSE is MIT for software. README badge mentions Anti-996. Neither establishes independent permission to redistribute original news text. Raw data stays local."
+  },
+  "original_sizes": {
+    "train": 180000,
+    "dev": 10000,
+    "test": 10000
+  },
+  "empty_rows": {},
+  "conflicting_texts_removed": 56,
+  "cross_split_duplicate_texts": 197,
+  "prepared": {
+    "train": {
+      "size": 178689,
+      "class_counts": {
+        "教育": 17971,
+        "科技": 17960,
+        "房产": 17264,
+        "体育": 18000,
+        "社会": 17989,
+        "娱乐": 17998,
+        "游戏": 17943,
+        "股票": 17694,
+        "时政": 17969,
+        "财经": 17901
+      }
+    },
+    "dev": {
+      "size": 9981,
+      "class_counts": {
+        "股票": 991,
+        "房产": 993,
+        "财经": 1000,
+        "游戏": 1000,
+        "科技": 1000,
+        "娱乐": 1000,
+        "时政": 999,
+        "社会": 999,
+        "体育": 1000,
+        "教育": 999
+      }
+    },
+    "test": {
+      "size": 9983,
+      "class_counts": {
+        "房产": 993,
+        "股票": 994,
+        "教育": 1000,
+        "游戏": 1000,
+        "财经": 998,
+        "时政": 1000,
+        "娱乐": 1000,
+        "科技": 999,
+        "社会": 999,
+        "体育": 1000
+      }
+    }
+  },
+  "test_policy": "Only audited for schema/duplicates. No model evaluation or tuning on test in this step."
+}

@@ -1,0 +1,83 @@
+{
+  "model": "obikastanya/statickd-iptc",
+  "revision": "b9b1ed572ff67995a43e2fd496e00f63f764156e",
+  "trained_by_project": false,
+  "model_load_seconds": 0.9032927999942331,
+  "diagnostics": {
+    "rows": 23,
+    "agreement_with_AI_suggestions_ONLY": {
+      "title_only": {
+        "agreed_with_provisional_AI_label": 8,
+        "AI_labeled_reference_count": 12,
+        "NOT_gold_accuracy": true
+      },
+      "title_and_body": {
+        "agreed_with_provisional_AI_label": 9,
+        "AI_labeled_reference_count": 12,
+        "NOT_gold_accuracy": true
+      }
+    },
+    "prediction_changed_with_body": 10,
+    "seconds_for_both_modes": 0.019703500001924112
+  },
+  "external": {
+    "rows": 258,
+    "reference_type": "publisher section mapping, NOT human gold",
+    "reference_categories_present": 7,
+    "agreement_with_publisher_labels": 0.7441860465116279,
+    "macro_f1_against_publisher_labels_over_7_reference_categories": 0.7128299935222904,
+    "predicted_other_than_7_reference_categories": 18,
+    "inference_seconds": 0.10454840000602417,
+    "class_counts": {
+      "04000000": 50,
+      "11000000": 50,
+      "15000000": 50,
+      "07000000": 50,
+      "08000000": 27,
+      "01000000": 5,
+      "10000000": 26
+    },
+    "per_category_agreement": {
+      "01000000": 1.0,
+      "04000000": 0.92,
+      "07000000": 0.52,
+      "08000000": 0.5185185185185185,
+      "10000000": 0.8461538461538461,
+      "11000000": 0.68,
+      "15000000": 0.9
+    }
+  },
+  "user_regression": {
+    "text": "习近平前往美国g20",
+    "prediction": {
+      "topic_id": "11000000",
+      "topic": "政治",
+      "top3": [
+        {
+          "topic_id": "11000000",
+          "topic": "政治",
+          "raw_softmax_score_NOT_calibrated": 0.9999951975283713
+        },
+        {
+          "topic_id": "17000000",
+          "topic": "天气",
+          "raw_softmax_score_NOT_calibrated": 2.5643719222095546e-06
+        },
+        {
+          "topic_id": "04000000",
+          "topic": "经济、商业和金融",
+          "raw_softmax_score_NOT_calibrated": 1.547882692042605e-06
+        }
+      ],
+      "known_tokens_used": 5
+    },
+    "scope": "single out-of-scope short headline; NOT accuracy evidence"
+  },
+  "limitations": [
+    "Headline input is outside upstream intended use",
+    "12 provisional diagnostic labels were AI-suggested using title/lead only",
+    "External section labels can be wrong and cover only 7 themes",
+    "No independent Chinese calibration or reliable rejection threshold",
+    "No training or hyperparameter selection performed in this experiment"
+  ]
+}

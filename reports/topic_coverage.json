@@ -1,0 +1,100 @@
+{
+  "input_training_rows": {
+    "tnews": 43513,
+    "thucnews": 178689
+  },
+  "excluded_rows_overlapping_any_existing_validation_or_test": {},
+  "unique_training_texts": 222202,
+  "duplicate_training_rows_merged": 0,
+  "review_batch_size": 170,
+  "verified_labels": 0,
+  "near_duplicate_check": "not implemented",
+  "publication_dates": "unknown; not inferred from repository date",
+  "coverage": {
+    "01000000": {
+      "name": "艺术、文化、娱乐和媒体",
+      "candidate_count_NOT_verified": 25210,
+      "verified_count": 0
+    },
+    "02000000": {
+      "name": "犯罪、法律和司法",
+      "candidate_count_NOT_verified": 1093,
+      "verified_count": 0
+    },
+    "03000000": {
+      "name": "灾难、事故和突发事件",
+      "candidate_count_NOT_verified": 1097,
+      "verified_count": 0
+    },
+    "04000000": {
+      "name": "经济、商业和金融",
+      "candidate_count_NOT_verified": 65098,
+      "verified_count": 0
+    },
+    "05000000": {
+      "name": "教育",
+      "candidate_count_NOT_verified": 20829,
+      "verified_count": 0
+    },
+    "06000000": {
+      "name": "环境",
+      "candidate_count_NOT_verified": 335,
+      "verified_count": 0
+    },
+    "07000000": {
+      "name": "卫生",
+      "candidate_count_NOT_verified": 778,
+      "verified_count": 0
+    },
+    "08000000": {
+      "name": "人性",
+      "candidate_count_NOT_verified": 1189,
+      "verified_count": 0
+    },
+    "09000000": {
+      "name": "劳动",
+      "candidate_count_NOT_verified": 919,
+      "verified_count": 0
+    },
+    "10000000": {
+      "name": "生活方式和休闲",
+      "candidate_count_NOT_verified": 27072,
+      "verified_count": 0
+    },
+    "11000000": {
+      "name": "政治",
+      "candidate_count_NOT_verified": 24509,
+      "verified_count": 0
+    },
+    "12000000": {
+      "name": "宗教和信仰",
+      "candidate_count_NOT_verified": 102,
+      "verified_count": 0
+    },
+    "13000000": {
+      "name": "科学技术",
+      "candidate_count_NOT_verified": 22706,
+      "verified_count": 0
+    },
+    "14000000": {
+      "name": "社会",
+      "candidate_count_NOT_verified": 18321,
+      "verified_count": 0
+    },
+    "15000000": {
+      "name": "体育",
+      "candidate_count_NOT_verified": 21323,
+      "verified_count": 0
+    },
+    "16000000": {
+      "name": "冲突、战争与和平",
+      "candidate_count_NOT_verified": 3428,
+      "verified_count": 0
+    },
+    "17000000": {
+      "name": "天气",
+      "candidate_count_NOT_verified": 368,
+      "verified_count": 0
+    }
+  }
+}

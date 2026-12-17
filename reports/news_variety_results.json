@@ -1,0 +1,479 @@
+{
+  "fixture_sha256": "c98aaacb860280ef697e34430365ecfdc3fe2960b1eb4c81167d9b4023a7e9c0",
+  "protocol": "20条2025—2026年真实新闻来源，17个一级主题均有覆盖；标题和摘要由AI根据已查阅来源中文转述，并非原文全文。AI参考类别在预测前固定；非人工金标准，非随机抽样，无训练或调参。保留所有结果。",
+  "case_count": 20,
+  "reference_topics": 17,
+  "title_matches_AI_reference": 16,
+  "summary_matches_AI_reference": 18,
+  "critical_5_matches_AI_reference": 4,
+  "engineering_demo_gate_passed": true,
+  "gate_definition": "仅作为是否继续整理演示和仓库的工程门槛：摘要模式至少16/20主类别一致，且政治、战争和平、天气、宗教、卫生五类至少4类一致；不能据此宣称产品级准确率。",
+  "formal_accuracy": null,
+  "same_news_or_paraphrases_in_upstream_pretraining": "unknown",
+  "results": [
+    {
+      "id": "N01",
+      "expected": "01000000",
+      "title": "戛纳电影节公布获奖名单，《普通事故》获金棕榈奖",
+      "summary": "2025年戛纳电影节举行颁奖活动，伊朗导演贾法尔·帕纳希执导的影片获得金棕榈奖，中国电影《狂野时代》获得特别奖。报道重点是电影作品及电影节奖项。",
+      "url": "https://finance.sina.com.cn/jjxw/2025-05-25/doc-inexucqa6599004.shtml",
+      "reference_author": "AI assistant before inference",
+      "reference_is_human_gold": false,
+      "title_prediction": "08000000",
+      "title_top3": [
+        "人性",
+        "艺术、文化、娱乐和媒体",
+        "灾难、事故和突发事件"
+      ],
+      "title_matches_AI_reference": false,
+      "summary_prediction": "01000000",
+      "summary_top3": [
+        "艺术、文化、娱乐和媒体",
+        "人性",
+        "生活方式和休闲"
+      ],
+      "summary_matches_AI_reference": true
+    },
+    {
+      "id": "N02",
+      "expected": "02000000",
+      "title": "明家犯罪集团案一审公开宣判",
+      "summary": "温州市中级人民法院于2025年9月29日对该犯罪集团案作出一审判决。被告人涉及诈骗、故意杀人、故意伤害等罪名，法院依据各人犯罪事实和情节分别判处刑罚。",
+      "url": "https://news.cctv.cn/2025/09/29/ARTI3Er4XgRF4cHxw9h9FKAr250929.shtml",
+      "reference_author": "AI assistant before inference",
+      "reference_is_human_gold": false,
+      "title_prediction": "02000000",
+      "title_top3": [
+        "犯罪、法律和司法",
+        "政治",
+        "经济、商业和金融"
+      ],
+      "title_matches_AI_reference": true,
+      "summary_prediction": "02000000",
+      "summary_top3": [
+        "犯罪、法律和司法",
+        "政治",
+        "社会"
+      ],
+      "summary_matches_AI_reference": true
+    },
+    {
+      "id": "N03",
+      "expected": "03000000",
+      "title": "中国多地遭暴雨洪水袭击，人员伤亡并启动转移安置",
+      "summary": "美联社2026年5月20日报道，中国部分地区遭受强降雨和洪灾。湖南、湖北、贵州等地出现人员死亡、失踪、房屋受损及交通通信中断，救援人员协助被困居民撤离。",
+      "url": "https://apnews.com/article/50c9f939a11448c24bc92f570fc228aa",
+      "translation": "English source paraphrased in Chinese",
+      "reference_author": "AI assistant before inference",
+      "reference_is_human_gold": false,
+      "title_prediction": "03000000",
+      "title_top3": [
+        "灾难、事故和突发事件",
+        "冲突、战争与和平",
+        "天气"
+      ],
+      "title_matches_AI_reference": true,
+      "summary_prediction": "03000000",
+      "summary_top3": [
+        "灾难、事故和突发事件",
+        "冲突、战争与和平",
+        "天气"
+      ],
+      "summary_matches_AI_reference": true
+    },
+    {
+      "id": "N04",
+      "expected": "04000000",
+      "title": "国家统计局公布2025年经济数据，GDP增长5.0%",
+      "summary": "国家统计局发布年度统计公报，初步核算2025年国内生产总值超过140万亿元，同比增长5.0%。公报列出了三次产业增加值、消费和投资对增长的贡献等数据。",
+      "url": "https://www.stats.gov.cn/sj/zxfb/202602/t20260228_1962662.html",
+      "reference_author": "AI assistant before inference",
+      "reference_is_human_gold": false,
+      "title_prediction": "04000000",
+      "title_top3": [
+        "经济、商业和金融",
+        "政治",
+        "环境"
+      ],
+      "title_matches_AI_reference": true,
+      "summary_prediction": "04000000",
+      "summary_top3": [
+        "经济、商业和金融",
+        "政治",
+        "环境"
+      ],
+      "summary_matches_AI_reference": true
+    },
+    {
+      "id": "N05",
+      "expected": "05000000",
+      "title": "2025年全国高考报名人数为1335万人",
+      "summary": "教育部介绍当年高考报名规模及考试准备情况，会同有关部门开展考试组织、入场安检、作弊治理和考生服务，并为残障考生提供必要便利。",
+      "url": "https://www.moe.gov.cn/jyb_xwfb/xw_zt/moe_357/2025/2025_zt10/mtbd/202506/t20250610_1193607.html",
+      "reference_author": "AI assistant before inference",
+      "reference_is_human_gold": false,
+      "title_prediction": "09000000",
+      "title_top3": [
+        "劳动",
+        "教育",
+        "环境"
+      ],
+      "title_matches_AI_reference": false,
+      "summary_prediction": "05000000",
+      "summary_top3": [
+        "教育",
+        "政治",
+        "劳动"
+      ],
+      "summary_matches_AI_reference": true
+    },
+    {
+      "id": "N06",
+      "expected": "06000000",
+      "title": "世界气象组织报告指出臭氧层持续恢复",
+      "summary": "世界气象组织2026年9月发布公报，认为淘汰消耗臭氧层物质的国际行动持续见效。南极臭氧洞在2025年处于近几十年较小水平，但仍有年度波动，需要继续监测并落实保护措施。",
+      "url": "https://wmo.int/zh-hans/media/press-release/wmogongbaojieshichouyangcenghuifudechengjiuyutiaozhan",
+      "reference_author": "AI assistant before inference",
+      "reference_is_human_gold": false,
+      "title_prediction": "06000000",
+      "title_top3": [
+        "环境",
+        "天气",
+        "经济、商业和金融"
+      ],
+      "title_matches_AI_reference": true,
+      "summary_prediction": "06000000",
+      "summary_top3": [
+        "环境",
+        "天气",
+        "灾难、事故和突发事件"
+      ],
+      "summary_matches_AI_reference": true
+    },
+    {
+      "id": "N07",
+      "expected": "07000000",
+      "title": "世卫组织称麻疹死亡减少，但免疫接种缺口仍存在",
+      "summary": "世界卫生组织2026年11月发布报告，指出全球麻疹死亡人数较过去下降，但仍有大量儿童未接种或未充分接种疫苗。报告要求加强疾病监测和疫苗服务，避免防控进展倒退。",
+      "url": "https://www.who.int/zh/news/item/27-11-2026-historic-low-in-measles-deaths--but-immunization-gaps-threaten-progress",
+      "reference_author": "AI assistant before inference",
+      "reference_is_human_gold": false,
+      "title_prediction": "07000000",
+      "title_top3": [
+        "卫生",
+        "灾难、事故和突发事件",
+        "环境"
+      ],
+      "title_matches_AI_reference": true,
+      "summary_prediction": "07000000",
+      "summary_top3": [
+        "卫生",
+        "灾难、事故和突发事件",
+        "环境"
+      ],
+      "summary_matches_AI_reference": true
+    },
+    {
+      "id": "N08",
+      "expected": "08000000",
+      "title": "韩国爱宝乐园为大熊猫双胞胎举办两周岁生日会",
+      "summary": "2025年7月7日，旅韩大熊猫双胞胎睿宝和辉宝迎来两周岁生日。爱宝乐园为两只熊猫举行庆祝活动，多地熊猫爱好者到场送上生日祝福。",
+      "url": "https://news.cctv.cn/2025/07/07/ARTIeUUpz0C09ehmSxvMAZNd250707.shtml",
+      "reference_author": "AI assistant before inference",
+      "reference_is_human_gold": false,
+      "title_prediction": "08000000",
+      "title_top3": [
+        "人性",
+        "生活方式和休闲",
+        "社会"
+      ],
+      "title_matches_AI_reference": true,
+      "summary_prediction": "08000000",
+      "summary_top3": [
+        "人性",
+        "生活方式和休闲",
+        "艺术、文化、娱乐和媒体"
+      ],
+      "summary_matches_AI_reference": true
+    },
+    {
+      "id": "N09",
+      "expected": "09000000",
+      "title": "波音战机工厂劳资谈判未果，工会成员准备罢工",
+      "summary": "中央社2025年8月4日报道，约3200名波音技术工人所属工会成员投票否决资方修改后的四年期劳动协议。劳资双方未能达成一致，相关工厂面临罢工行动。",
+      "url": "https://www.cna.com.tw/news/aopl/202508040027.aspx",
+      "reference_author": "AI assistant before inference",
+      "reference_is_human_gold": false,
+      "title_prediction": "09000000",
+      "title_top3": [
+        "劳动",
+        "冲突、战争与和平",
+        "灾难、事故和突发事件"
+      ],
+      "title_matches_AI_reference": true,
+      "summary_prediction": "09000000",
+      "summary_top3": [
+        "劳动",
+        "经济、商业和金融",
+        "灾难、事故和突发事件"
+      ],
+      "summary_matches_AI_reference": true
+    },
+    {
+      "id": "N10",
+      "expected": "10000000",
+      "title": "漓江徒步成为游客体验山水的新方式",
+      "summary": "新华社2026年2月报道，游客沿漓江岸线步行，穿行古镇、村庄和码头，在行走中欣赏山水风光。管理部门针对增长的徒步需求开展线路测评，计划改善沿岸步行体验。",
+      "url": "https://www.xinhuanet.com/20260225/c301fbc50b6f4b318042c0536e5f979e/c.html",
+      "reference_author": "AI assistant before inference",
+      "reference_is_human_gold": false,
+      "title_prediction": "10000000",
+      "title_top3": [
+        "生活方式和休闲",
+        "环境",
+        "经济、商业和金融"
+      ],
+      "title_matches_AI_reference": true,
+      "summary_prediction": "10000000",
+      "summary_top3": [
+        "生活方式和休闲",
+        "经济、商业和金融",
+        "环境"
+      ],
+      "summary_matches_AI_reference": true
+    },
+    {
+      "id": "N11",
+      "expected": "11000000",
+      "title": "习近平在北京同俄罗斯总统普京举行会谈",
+      "summary": "新华社2025年9月2日报道，习近平在人民大会堂同来华参加有关活动的普京举行会谈。双方讨论两国关系与合作，并提及共同纪念二战胜利等议题。",
+      "url": "https://www.xinhuanet.com/politics/leaders/20250902/63f904d29d294c9ca54fd11d16f39fdc/c.html",
+      "reference_author": "AI assistant before inference",
+      "reference_is_human_gold": false,
+      "title_prediction": "11000000",
+      "title_top3": [
+        "政治",
+        "冲突、战争与和平",
+        "经济、商业和金融"
+      ],
+      "title_matches_AI_reference": true,
+      "summary_prediction": "11000000",
+      "summary_top3": [
+        "政治",
+        "冲突、战争与和平",
+        "人性"
+      ],
+      "summary_matches_AI_reference": true
+    },
+    {
+      "id": "N12",
+      "expected": "12000000",
+      "title": "教宗召集枢机会议商讨天主教会未来工作重点",
+      "summary": "美联社2026年1月7日报道，教宗良十四世召集枢机来到罗马，就未来两年的教会工作重点提供建议。会议关注教会使命与信众需要，而未将旧式拉丁弥撒争议作为主要议题。",
+      "url": "https://apnews.com/article/215bc344c4fd86f634d140dc84c4f0f3",
+      "translation": "English source paraphrased in Chinese",
+      "reference_author": "AI assistant before inference",
+      "reference_is_human_gold": false,
+      "title_prediction": "12000000",
+      "title_top3": [
+        "宗教和信仰",
+        "科学技术",
+        "劳动"
+      ],
+      "title_matches_AI_reference": true,
+      "summary_prediction": "12000000",
+      "summary_top3": [
+        "宗教和信仰",
+        "政治",
+        "冲突、战争与和平"
+      ],
+      "summary_matches_AI_reference": true
+    },
+    {
+      "id": "N13",
+      "expected": "13000000",
+      "title": "人民大学团队利用人工智能发现新超导材料",
+      "summary": "中国人民大学2026年8月介绍研究团队将人工智能用于材料探索。团队在前期成果基础上继续筛选候选材料，并发现多个已由实验验证、临界温度超过10K的新超导材料。",
+      "url": "https://se-office.ruc.edu.cn/xwdt/8762b4370f3c4a8f9ad26e2002866a03.htm",
+      "reference_author": "AI assistant before inference",
+      "reference_is_human_gold": false,
+      "title_prediction": "13000000",
+      "title_top3": [
+        "科学技术",
+        "教育",
+        "环境"
+      ],
+      "title_matches_AI_reference": true,
+      "summary_prediction": "13000000",
+      "summary_top3": [
+        "科学技术",
+        "环境",
+        "教育"
+      ],
+      "summary_matches_AI_reference": true
+    },
+    {
+      "id": "N14",
+      "expected": "14000000",
+      "title": "两部门部署经济困难失能老年人的集中照护服务",
+      "summary": "民政部、财政部2025年发布通知，要求满足经济困难失能老年人等群体的集中照护需求，加强服务类社会救助、养老服务供给与相关政策资源衔接。",
+      "url": "https://news.cctv.cn/2025/03/12/ARTIfmjt4iUt2RIu9C6wZCWc250312.shtml",
+      "reference_author": "AI assistant before inference",
+      "reference_is_human_gold": false,
+      "title_prediction": "04000000",
+      "title_top3": [
+        "经济、商业和金融",
+        "社会",
+        "卫生"
+      ],
+      "title_matches_AI_reference": false,
+      "summary_prediction": "14000000",
+      "summary_top3": [
+        "社会",
+        "政治",
+        "经济、商业和金融"
+      ],
+      "summary_matches_AI_reference": true
+    },
+    {
+      "id": "N15",
+      "expected": "15000000",
+      "title": "世乒赛男团决赛中国队战胜日本队夺冠",
+      "summary": "新华社2026年5月11日报道，在伦敦举行的世界乒乓球团体锦标赛男子团体决赛中，中国队以3比0击败日本队，取得该项目冠军。",
+      "url": "https://www.xinhuanet.com/sports/20260511/07bb6a06350e4d1f8153f59f7e3fa3d6/c.html",
+      "reference_author": "AI assistant before inference",
+      "reference_is_human_gold": false,
+      "title_prediction": "15000000",
+      "title_top3": [
+        "体育",
+        "人性",
+        "生活方式和休闲"
+      ],
+      "title_matches_AI_reference": true,
+      "summary_prediction": "15000000",
+      "summary_top3": [
+        "体育",
+        "人性",
+        "冲突、战争与和平"
+      ],
+      "summary_matches_AI_reference": true
+    },
+    {
+      "id": "N16",
+      "expected": "16000000",
+      "title": "古特雷斯欢迎加沙停火和释放被扣押人员协议",
+      "summary": "联合国秘书长2025年1月15日发表声明，对以色列与哈马斯达成停火和释放被扣押人员协议表示欢迎，敦促各方遵守承诺、落实停火，并消除向加沙提供人道援助的障碍。",
+      "url": "https://www.xinhuanet.com/20250116/8630d1d489c8491796577dc868c2142d/c.html",
+      "boundary_note": "政治与战争和平有交叉；主标签按停火主题固定为战争和平",
+      "reference_author": "AI assistant before inference",
+      "reference_is_human_gold": false,
+      "title_prediction": "02000000",
+      "title_top3": [
+        "犯罪、法律和司法",
+        "灾难、事故和突发事件",
+        "冲突、战争与和平"
+      ],
+      "title_matches_AI_reference": false,
+      "summary_prediction": "03000000",
+      "summary_top3": [
+        "灾难、事故和突发事件",
+        "冲突、战争与和平",
+        "犯罪、法律和司法"
+      ],
+      "summary_matches_AI_reference": false
+    },
+    {
+      "id": "N17",
+      "expected": "17000000",
+      "title": "中央气象台预报竹节草回旋少动，苏皖持续强降雨",
+      "summary": "2025年7月31日，气象部门预计台风竹节草将回旋少动，江苏和安徽部分地区会有持续强降雨。预报提醒公众关注风雨变化、出行影响与可能发生的次生灾害。",
+      "url": "https://news.cctv.cn/2025/07/31/ARTIyrVGAHdZpTCQFmJ303tG250731.shtml",
+      "reference_author": "AI assistant before inference",
+      "reference_is_human_gold": false,
+      "title_prediction": "17000000",
+      "title_top3": [
+        "天气",
+        "环境",
+        "灾难、事故和突发事件"
+      ],
+      "title_matches_AI_reference": true,
+      "summary_prediction": "17000000",
+      "summary_top3": [
+        "天气",
+        "灾难、事故和突发事件",
+        "环境"
+      ],
+      "summary_matches_AI_reference": true
+    },
+    {
+      "id": "N18",
+      "expected": "04000000",
+      "title": "中国11月乘用车出口增长，车企加快拓展海外市场",
+      "summary": "美联社2026年12月10日报道，行业协会数据显示中国11月乘用车出口量同比增加，电动汽车和混合动力汽车的海外需求带动出口。报道同时讨论国内需求和车企经营压力。",
+      "url": "https://apnews.com/article/52bd792e25ea7d39d7b95b0a1789cca5",
+      "translation": "English source paraphrased in Chinese",
+      "reference_author": "AI assistant before inference",
+      "reference_is_human_gold": false,
+      "title_prediction": "04000000",
+      "title_top3": [
+        "经济、商业和金融",
+        "劳动",
+        "生活方式和休闲"
+      ],
+      "title_matches_AI_reference": true,
+      "summary_prediction": "04000000",
+      "summary_top3": [
+        "经济、商业和金融",
+        "劳动",
+        "生活方式和休闲"
+      ],
+      "summary_matches_AI_reference": true
+    },
+    {
+      "id": "N19",
+      "expected": "04000000",
+      "title": "国家统计局发布2026年前11个月房地产开发和销售情况",
+      "summary": "国家统计局2026年12月发布房地产市场月度数据，统计全国开发投资、新建商品房销售、待售面积等指标，并分地区公布开发和销售情况，用于观察房地产市场运行。",
+      "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966081.html",
+      "reference_author": "AI assistant before inference",
+      "reference_is_human_gold": false,
+      "title_prediction": "04000000",
+      "title_top3": [
+        "经济、商业和金融",
+        "生活方式和休闲",
+        "卫生"
+      ],
+      "title_matches_AI_reference": true,
+      "summary_prediction": "04000000",
+      "summary_top3": [
+        "经济、商业和金融",
+        "卫生",
+        "政治"
+      ],
+      "summary_matches_AI_reference": true
+    },
+    {
+      "id": "N20",
+      "expected": "01000000",
+      "title": "上海国际电影节金爵奖揭晓，《大西洋》获最佳影片",
+      "summary": "国家电影局2026年6月报道，第28届上海国际电影节举办金爵奖颁奖典礼。《大西洋》获得最佳影片和最佳摄影，《纸盒藏迷》的主演张颂文获得最佳男演员。",
+      "url": "https://www.chinafilm.gov.cn/xwzx/gzdt/202606/t20260623_995698.html",
+      "reference_author": "AI assistant before inference",
+      "reference_is_human_gold": false,
+      "title_prediction": "01000000",
+      "title_top3": [
+        "艺术、文化、娱乐和媒体",
+        "人性",
+        "生活方式和休闲"
+      ],
+      "title_matches_AI_reference": true,
+      "summary_prediction": "08000000",
+      "summary_top3": [
+        "人性",
+        "艺术、文化、娱乐和媒体",
+        "生活方式和休闲"
+      ],
+      "summary_matches_AI_reference": false
+    }
+  ]
+}

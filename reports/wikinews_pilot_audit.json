@@ -1,0 +1,24 @@
+{
+  "unique_articles": 38,
+  "category_sample_counts": {
+    "环境": 9,
+    "健康": 10,
+    "宗教": 8,
+    "天气": 10,
+    "劳动": 1,
+    "劳工": 0
+  },
+  "topic_candidate_counts_NOT_verified": {
+    "07000000": 10,
+    "06000000": 9,
+    "17000000": 10,
+    "12000000": 8,
+    "09000000": 1
+  },
+  "with_plain_text": 3,
+  "with_wikitext": 38,
+  "published_dates_verified": 0,
+  "gold_labels": 0,
+  "training_eligible": 0,
+  "sample_policy": "Up to10 direct category members sorted by category-addition timestamp, NOT publication date. May include old articles and ambiguous categories."
+}
